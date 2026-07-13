@@ -1,4 +1,4 @@
-
+﻿
 ﻿﻿# 🌟 AuraGen-OCR 🌟
 =======
 
@@ -37,7 +37,7 @@
 
 ### Setup (For Developers)
 ```bash
-git clone https://github.com/m-shamim09/AuraGen-OCR
+git clone https://github.com/agentic-saim09/AuraGen-OCR
 cd AuraGen-OCR
 poetry install
 poetry shell
@@ -86,14 +86,14 @@ AuraGen-OCR benchmarks favorably against industry standards, providing cloud-lev
 
 Join us in building the most advanced open-source OCR toolkit!
 
-- **GitHub**: [m-shamim09/AuraGen-OCR](https://github.com/m-shamim09/AuraGen-OCR)
+- **GitHub**: [agentic-saim09/AuraGen-OCR](https://github.com/agentic-saim09/AuraGen-OCR)
 
 ---
 
 ## 📜 License & Credits
 
 - **Code**: Licensed under [GPL-3.0](LICENSE).
-- **Author**: [m-shamim09 (m-shamim09)](https://github.com/m-shamim09)
+- **Author**: [agentic-saim09 (agentic-saim09)](https://github.com/agentic-saim09)
 
 ---
 
@@ -112,8 +112,8 @@ Join us in building the most advanced open-source OCR toolkit!
 
 ## Author & Contact
 
-- **Author:** Muhammad Shamim
-- **GitHub:** [@m-shamim09](https://github.com/m-shamim09)
-- **Email:** [mshamim.work@gmail.com](mailto:mshamim.work@gmail.com)
-- **Profile:** https://github.com/m-shamim09
+- **Author:** Agentic Saim
+- **GitHub:** [@agentic-saim09](https://github.com/agentic-saim09)
+- **Email:** [agenticsaim.work@gmail.com](mailto:agenticsaim.work@gmail.com)
+- **Profile:** https://github.com/agentic-saim09
 
